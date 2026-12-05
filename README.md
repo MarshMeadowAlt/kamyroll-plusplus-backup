@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/kamyroll-plusplus](https://github.com/MarshMeadow/kamyroll-plusplus)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # kamyroll++
 Kamyroll Reborn! Kamyroll is an anime streaming app offering the Crunchyroll catalog.
 
